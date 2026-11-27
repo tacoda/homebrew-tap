@@ -5,21 +5,21 @@
 class Keystone < Formula
   desc "Project harness for coding agents — scaffolds harness/ and per-agent activation files into your repo."
   homepage "https://github.com/tacoda/keystone"
-  version "5.0.2"
+  version "6.0.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/tacoda/keystone/releases/download/v5.0.2/keystone_5.0.2_darwin_x86_64.tar.gz"
-      sha256 "da72669b2b7b800ca096fd2a2b00a316a1415606ae874100c3d9601b1e1c5e76"
+      url "https://github.com/tacoda/keystone/releases/download/v6.0.0/keystone_6.0.0_darwin_x86_64.tar.gz"
+      sha256 "114bcaa709ed58e736151f153facd0fc9266fb065051fa545e6815cf031fd44f"
 
       define_method(:install) do
         bin.install "keystone"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/tacoda/keystone/releases/download/v5.0.2/keystone_5.0.2_darwin_arm64.tar.gz"
-      sha256 "f4f5c006d597e32b7020cc6aa3ca29790c7b9e16273eeaaa9491d216f4f215ab"
+      url "https://github.com/tacoda/keystone/releases/download/v6.0.0/keystone_6.0.0_darwin_arm64.tar.gz"
+      sha256 "9f33fcaa5a74c09ae250f4cf405cfb691890be6bb9d2216d43fc3cc51f54a77d"
 
       define_method(:install) do
         bin.install "keystone"
@@ -29,15 +29,15 @@ class Keystone < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/tacoda/keystone/releases/download/v5.0.2/keystone_5.0.2_linux_x86_64.tar.gz"
-      sha256 "6af8423c58518c87075fd28b72d83ed0a0b78780d5186285eb2362dafb31cbb0"
+      url "https://github.com/tacoda/keystone/releases/download/v6.0.0/keystone_6.0.0_linux_x86_64.tar.gz"
+      sha256 "aaeeaeb9eb55f9cad5138800c5889673f960a929c4429ce0dd47686e962f1180"
       define_method(:install) do
         bin.install "keystone"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/tacoda/keystone/releases/download/v5.0.2/keystone_5.0.2_linux_arm64.tar.gz"
-      sha256 "191a7fa4c714e2480dfc177a73ce40a4ffc4823076efbed7cd3963c4c04c5b8b"
+      url "https://github.com/tacoda/keystone/releases/download/v6.0.0/keystone_6.0.0_linux_arm64.tar.gz"
+      sha256 "b62cf5568fcc8c2ecc7c64f0568c90c9deab9b41d8925536b1f971fd9fd35e07"
       define_method(:install) do
         bin.install "keystone"
       end
